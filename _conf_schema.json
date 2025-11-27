@@ -1,0 +1,76 @@
+{
+  "mode": {
+    "description": "调用模式",
+    "type": "string",
+    "options": ["google", "proxy"],
+    "default": "proxy"
+  },
+  "api_key": {
+    "description": "API Key 或口令",
+    "type": "string",
+    "default": ""
+  },
+  "api_base": {
+    "description": "接口基础地址（proxy 模式使用）",
+    "type": "string",
+    "default": "http://127.0.0.1:7861"
+  },
+  "google_model_name": {
+    "description": "Google 模式默认模型",
+    "type": "string",
+    "hint": "如 gemini-3.0-pro",
+    "default": "gemini-3.0-pro"
+  },
+  "proxy_model_name": {
+    "description": "代理模式默认模型",
+    "type": "string",
+    "hint": "如 nano-banana-pro",
+    "default": "nano-banana-pro"
+  },
+  "use_stream": {
+    "description": "是否使用流式接口",
+    "type": "bool",
+    "default": true
+  },
+  "temperature": {
+    "description": "采样温度",
+    "type": "float",
+    "default": 1.0
+  },
+  "max_retry_attempts": {
+    "description": "最大重试次数",
+    "type": "int",
+    "default": 3
+  },
+  "group_control_mode": {
+    "description": "群控制模式",
+    "type": "string",
+    "options": ["off", "whitelist", "blacklist"],
+    "default": "off"
+  },
+  "group_list": {
+    "description": "群白/黑名单列表",
+    "type": "list",
+    "default": []
+  },
+  "group_rate_window_seconds": {
+    "description": "群调用限流周期（秒）",
+    "type": "int",
+    "default": 3600
+  },
+  "group_rate_max_calls": {
+    "description": "单群周期最大调用次数",
+    "type": "int",
+    "default": 10
+  },
+  "images_cleanup_enabled": {
+    "description": "是否定期清理 images 目录",
+    "type": "bool",
+    "default": true
+  },
+  "images_cleanup_interval_days": {
+    "description": "images 目录清理周期（天）",
+    "type": "int",
+    "default": 3
+  }
+}

@@ -1,6 +1,18 @@
-name: helloworld # 插件唯一识别名，以 astrbot_plugin_ 前缀开头
-display_name: helloworld # 用于展示的名字，可以是方便人类阅读的名字（需要版本 >= v4.5.0，低版本不会报错，请放心填写）
-desc: AstrBot 插件示例。 # 插件简短描述
-version: v1.3.0 # 插件版本号。格式：v1.1.1 或者 v1.1
-author: Soulter # 作者
-repo: https://github.com/Soulter/helloworld # 插件的仓库地址
+name: astrbot_plugin_gemini_banana
+version: 0.1.0
+author: MortyGGT
+desc: 调用 Google Gemini/Imagen 模型进行绘图，支持第三方接口配置 （测试）。
+url: https://github.com/mortyGGT/astrbot_plugin_gemini_banana
+config:
+  api_key:
+    type: string
+    desc: "Google API Key (必填)"
+    default: ""
+  base_url:
+    type: string
+    desc: "API Base URL (选填)。如果是官方接口请保持默认，如果是第三方/中转，请输入类似 https://api.openai-proxy.com"
+    default: "https://generativelanguage.googleapis.com"
+  model:
+    type: string
+    desc: "模型名称。建议使用 imagen-3.0-generate-001 (nano/banana 可在此处修改为对应映射名)"
+    default: "imagen-3.0-generate-001"
